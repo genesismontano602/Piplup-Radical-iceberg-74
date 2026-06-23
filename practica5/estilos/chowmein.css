@@ -1,0 +1,30 @@
+body{
+	background: turquoise;
+	color: white;
+	font-family: courier;
+}
+
+/*Titulos centrados*/
+h1, h3,p{
+	text-align: center;
+}
+
+/*parrafos, deben tener color aqua o cafe, tamaño
+ 18 e interlineado 25px*/
+
+p{
+	color:brown;
+	font-size: 18px;
+	line-height:25px;
+}
+/*parrafo 2 color negro,
+formato negritas, y letra
+inclina e interlineado 
+15px*/
+
+.maldito{
+	color: rgb(0, 0, 0);
+	font-weight: bolder;
+	font-style: italic;
+	line-height: 15px;
+}
